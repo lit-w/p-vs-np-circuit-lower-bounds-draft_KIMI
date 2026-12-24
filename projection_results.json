@@ -1,0 +1,109 @@
+{
+  "note": "finite exhaustive test of projection avoidance on fan-in-2 AND/OR/NOT circuits over n=4 variables",
+  "summary": [
+    {
+      "s_summary": 1,
+      "functional_classes": 22,
+      "syntactic_asts": 84,
+      "min_k_success": 3
+    },
+    {
+      "s_summary": 2,
+      "functional_classes": 90,
+      "syntactic_asts": 2034,
+      "min_k_success": 4
+    },
+    {
+      "s_summary": 3,
+      "functional_classes": 318,
+      "syntactic_asts": 62952,
+      "min_k_success": 4
+    }
+  ],
+  "details": [
+    {
+      "s": 1,
+      "k": 1,
+      "tested_X_count": 16,
+      "successful_pairs": 0,
+      "found_success_for_k": false
+    },
+    {
+      "s": 1,
+      "k": 2,
+      "tested_X_count": 120,
+      "successful_pairs": 0,
+      "found_success_for_k": false
+    },
+    {
+      "s": 1,
+      "k": 3,
+      "tested_X_count": 560,
+      "successful_pairs": 388,
+      "found_success_for_k": true
+    },
+    {
+      "s": 1,
+      "k": 4,
+      "tested_X_count": 1820,
+      "successful_pairs": 1810,
+      "found_success_for_k": true
+    },
+    {
+      "s": 2,
+      "k": 1,
+      "tested_X_count": 16,
+      "successful_pairs": 0,
+      "found_success_for_k": false
+    },
+    {
+      "s": 2,
+      "k": 2,
+      "tested_X_count": 120,
+      "successful_pairs": 0,
+      "found_success_for_k": false
+    },
+    {
+      "s": 2,
+      "k": 3,
+      "tested_X_count": 560,
+      "successful_pairs": 0,
+      "found_success_for_k": false
+    },
+    {
+      "s": 2,
+      "k": 4,
+      "tested_X_count": 1820,
+      "successful_pairs": 1412,
+      "found_success_for_k": true
+    },
+    {
+      "s": 3,
+      "k": 1,
+      "tested_X_count": 16,
+      "successful_pairs": 0,
+      "found_success_for_k": false
+    },
+    {
+      "s": 3,
+      "k": 2,
+      "tested_X_count": 120,
+      "successful_pairs": 0,
+      "found_success_for_k": false
+    },
+    {
+      "s": 3,
+      "k": 3,
+      "tested_X_count": 560,
+      "successful_pairs": 0,
+      "found_success_for_k": false
+    },
+    {
+      "s": 3,
+      "k": 4,
+      "tested_X_count": 1820,
+      "successful_pairs": 349,
+      "found_success_for_k": true
+    }
+  ]
+}

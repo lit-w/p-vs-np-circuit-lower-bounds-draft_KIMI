@@ -1,0 +1,56 @@
+{
+  "scope": "finite exhaustive or randomized checks only; no asymptotic lower-bound claim",
+  "checks": {
+    "algebraic_properties_exhaustive": {
+      "n_variables": 4,
+      "truth_tables_tested": 65536,
+      "max_anf_degree": 4,
+      "fraction_degree_4": 0.5,
+      "fraction_degree_4_and_full_anf_weight": 1.52587890625e-05,
+      "max_nonlinearity": 6,
+      "fraction_nonlinearity_at_least_4": 0.65966796875,
+      "nor_full_degree_and_full_anf_weight_circuit_size_fanin2": 4,
+      "counterexample_interpretation": "ANF degree n + ANF weight N is shared by NOR_n, which has a fan-in-2 circuit of n gates; hence this high-ANF property cannot certify superpolynomial circuit lower bounds."
+    },
+    "self_reduction_invariant_exhaustive_on_generated_maps": {
+      "trials": 2000,
+      "n_values": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "max_errors": 0,
+      "total_queries": 8000
+    },
+    "sat_self_reduction_exhaustive_small_cnfs": {
+      "formulas_tested": 3000,
+      "mismatches": 0,
+      "max_recovery_calls_per_variable": 1
+    }
+  },
+  "padding_ratios_samples": [
+    {
+      "n": 2,
+      "a": 4,
+      "k": 2,
+      "N_exponent": 16,
+      "simulation_exponent_over_logN": 1.0
+    },
+    {
+      "n": 3,
+      "a": 4,
+      "k": 2,
+      "N_exponent": 81,
+      "simulation_exponent_over_logN": 6.320987654320987
+    },
+    {
+      "n": 4,
+      "a": 4,
+      "k": 2,
+      "N_exponent": 256,
+      "simulation_exponent_over_logN": 256.0
+    }
+  ]
+}

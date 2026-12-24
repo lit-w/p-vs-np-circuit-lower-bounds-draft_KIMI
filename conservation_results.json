@@ -1,0 +1,5 @@
+{
+  "trials": 3000,
+  "failures": 0,
+  "identity": "f=h XOR correction(X,b,h)"
+}

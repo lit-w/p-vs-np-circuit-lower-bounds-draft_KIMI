@@ -5,6 +5,7 @@
 **配套文件（点击可直接查看源码或原始数据）：**
 
 - 验证脚本：[`verify_components.py`](./verify_components.py)、[`verify_projection.py`](./verify_projection.py)、[`verify_conservation.py`](./verify_conservation.py)
+- **Lean 4 形式化**：[`lean/PvsNPDraft.lean`](./lean/PvsNPDraft.lean)（纯 Lean 核心库，不依赖 Mathlib；已用 Lean v4.37.1 编译通过并核对公理依赖，说明见 [`lean/README.md`](./lean/README.md)）
 - 运行结果：[`verification_results.json`](./verification_results.json)、[`projection_results.json`](./projection_results.json)、[`conservation_results.json`](./conservation_results.json)、[`anf_largeness.json`](./anf_largeness.json)
 - 复现实验：克隆本仓库后，在仓库根目录运行 `python3 verify_components.py` 等三个脚本（仅依赖 Python 3 标准库与 math/random/itertools，无需第三方包）。
 
